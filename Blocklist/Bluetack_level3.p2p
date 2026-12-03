@@ -235,6 +235,7 @@ GLASGOW ELECTRIC PLANT:12.27.228.8-12.27.228.15
 GLASGOW ELECTRIC PLANT:12.27.240.0-12.27.247.255
 BAPTIST STATE CONVENTION:12.27.249.184-12.27.249.191
 Fowler Productions, Inc:12.28.80.128-12.28.80.255
+First Northern Consultants:12.28.109.32-12.28.109.63
 CHURCHILL DOWNS CALIFORNIA DBA:12.28.155.0-12.28.155.127
 AMAZON.COM:12.29.179.80-12.29.179.87
 DIVERSIFIED TECHNOLOGY CONSULTANTS:12.29.238.128-12.29.238.255
@@ -1528,7 +1529,6 @@ Gregorig Consulting:62.99.245.240-62.99.245.255
 The Akamai network:62.100.33.0-62.100.33.31
 Terralink S.r.l. - Internet Tecnology Company:62.100.65.0-62.100.65.127
 FAMA CONSULTING, via Iglesias 29/A, 20125 Milano:62.101.65.168-62.101.65.175
-SKYLAB public subnet:62.101.79.0-62.101.79.255
 VODAFONE OMNITEL public subnet:62.101.98.192-62.101.98.223
 VODAFONE OMNITEL public subnet:62.101.98.192-62.101.98.223
 Brand Factory Consulting GmbH:62.104.69.160-62.104.69.223
@@ -1896,7 +1896,6 @@ Bayerisches Rotes Kreuz - BVOBB:62.206.52.88-62.206.52.95
 Klicman Consulting:62.206.70.0-62.206.71.255
 Kasper Consulting AG:62.206.82.144-62.206.82.159
 Pyxis Consulting Group GmbH:62.206.82.176-62.206.82.191
-Advisorygroup AG:62.206.85.112-62.206.85.119
 Diakonisches Werk in Hessen und Nassau e.V:62.206.87.40-62.206.87.47
 Vision Consulting Deutschland oHG:62.206.87.200-62.206.87.207
 altavier Informationssystemne und Consulting GmbH:62.206.115.0-62.206.115.15
@@ -2479,7 +2478,6 @@ Church Of Christ:63.203.151.104-63.203.151.111
 Ward Ame Church:63.203.154.72-63.203.154.79
 Private Customer - SBC Internet Services:63.203.154.248-63.203.154.255
 Private Customer - SBC Internet Services:63.203.166.192-63.203.166.223
-Private Customer - SBC Internet Services:63.203.167.128-63.203.167.255
 In Sync Consulting & Education:63.203.172.16-63.203.172.23
 Natoma Advisors Inc:63.203.172.88-63.203.172.95
 Accurate Consulting:63.203.172.224-63.203.172.231
@@ -3846,6 +3844,7 @@ St Davids Episcopal Church:65.64.183.224-65.64.183.231
 Prestoncrest Church Of Christ:65.64.194.248-65.64.194.255
 Private Customer - SBC Internet Services:65.64.196.192-65.64.196.199
 Private Customer - SBC Internet Services:65.64.196.232-65.64.196.239
+Private Customer - SBC Internet Services:65.64.196.248-65.64.196.255
 Rolling Hills Church:65.64.197.8-65.64.197.15
 Private Customer - SBC Internet Services:65.64.198.128-65.64.198.135
 Private Customer - SBC Internet Services:65.64.198.208-65.64.198.223
@@ -4475,6 +4474,7 @@ Private Customer - SBC Internet Services:66.124.200.96-66.124.200.111
 IGS Consulting Group:66.124.205.0-66.124.205.31
 Inland Pac Advisors Inc:66.124.206.216-66.124.206.223
 SAN FRANCISCO MANDARIN BAPTIST CHURCH-040915030537:66.124.238.224-66.124.238.231
+Netscape Communications:66.124.241.192-66.124.241.199
 Netscape Communications:66.124.241.200-66.124.241.207
 Clear Path Consulting:66.125.8.192-66.125.8.199
 Episcopal Churches:66.125.18.96-66.125.18.103
@@ -4545,7 +4545,6 @@ St.Norbit Catholic Church:66.128.108.128-66.128.108.135
 Valley Internet Company:66.129.192.0-66.129.223.255
 American Express Financial Advisors:66.134.2.8-66.134.2.15
 municipal advisory council of texas:66.134.6.72-66.134.6.79
-Synerprise Consulting Services:66.134.14.32-66.134.14.39
 Middough Consulting:66.134.15.112-66.134.15.119
 Right Management Consulting--Gurnee:66.134.15.240-66.134.15.247
 Advisors, Consolidated Investment:66.134.18.120-66.134.18.127
@@ -5314,7 +5313,6 @@ Private Customer - SBC Internet Services:68.72.240.168-68.72.240.175
 Private Customer - SBC Internet Services:68.72.253.120-68.72.253.127
 Private Customer - SBC Internet Services:68.73.39.0-68.73.39.255
 Private Customer - SBC Internet Services:68.73.40.64-68.73.40.71
-Private Customer - SBC Internet Services:68.73.40.128-68.73.40.135
 Private Customer - SBC Internet Services:68.73.41.208-68.73.41.215
 Private Customer - SBC Internet Services:68.73.42.96-68.73.42.103
 Private Customer - SBC Internet Services:68.73.110.144-68.73.110.151
@@ -5326,7 +5324,6 @@ Private Customer - SBC Internet Services:68.73.133.96-68.73.133.103
 Private Customer - SBC Internet Services:68.73.163.32-68.73.163.39
 Private Customer - SBC Internet Services:68.73.174.184-68.73.174.191
 Private Customer - SBC Internet Services:68.73.175.80-68.73.175.87
-Thomas Holden:68.73.176.88-68.73.176.95
 Private Customer - SBC Internet Services:68.73.177.40-68.73.177.47
 Private Customer - SBC Internet Services:68.73.177.104-68.73.177.111
 Private Customer - SBC Internet Services:68.73.178.0-68.73.178.39
@@ -5381,7 +5378,6 @@ Private Customer - SBC Internet Services:68.75.222.120-68.75.222.127
 Private Customer - SBC Internet Services:68.75.223.72-68.75.223.79
 Private Customer - SBC Internet Services:68.75.229.240-68.75.229.247
 Private Customer - SBC Internet Services:68.75.231.136-68.75.231.143
-Private Customer - SBC Internet Services:68.75.232.32-68.75.232.39
 Private Customer - SBC Internet Services:68.75.236.16-68.75.236.23
 Private Customer - SBC Internet Services:68.75.238.144-68.75.238.151
 Private Customer - SBC Internet Services:68.75.248.192-68.75.248.199
@@ -6303,7 +6299,6 @@ Private Customer - SBC Internet Services:69.111.253.96-69.111.253.103
 Private Customer - SBC Internet Services:69.111.253.240-69.111.253.247
 WHERE2GETIT INC:69.128.96.160-69.128.96.167
 Lynda Stretton:69.130.62.168-69.130.62.175
-LBCKTX internal:69.149.122.0-69.149.123.255
 Yahoo Dsl-041115154637:69.149.196.128-69.149.196.135
 Private Customer - SBC Internet Services:69.150.212.0-69.150.213.255
 Universal Metro Holdings, Inc:69.152.0.0-69.152.31.255
@@ -6385,7 +6380,6 @@ SANDALS CHURCH-040924020220:69.227.104.128-69.227.104.159
 PLATINUM ADVISORS-041006014048:69.227.120.248-69.227.120.255
 AMAZON COM INC-041007010823:69.227.133.72-69.227.133.79
 BRYAN STRATTON-050125082805:69.227.145.128-69.227.145.135
-HOWARD CONSULTING GRP-050106045558:69.227.155.104-69.227.155.111
 APPRAISAL CONSULT GRP-041007014347:69.227.185.64-69.227.185.71
 CORNERSTONE CHURCH-041015015314:69.227.203.184-69.227.203.191
 SUN-NET CONSULTING-041011235914:69.227.216.64-69.227.216.71
@@ -7639,7 +7633,6 @@ CAMBRIDGE TECHNOLOGY CONSULTANTS:80.177.250.56-80.177.250.63
 NEFTEX PETROLEUM CONSULTANTS LTD:80.177.250.80-80.177.250.87
 CONSULTIAM LTD:80.177.251.216-80.177.251.219
 KALMUNDA CONSULTING LTD:80.177.253.32-80.177.253.47
-CONNECT COMPUTER CONSULTANTS LTD:80.177.255.184-80.177.255.191
 GOLDENLINES-ADSL:80.178.227.0-80.178.238.255
 Information Technology Company (ITC):80.191.0.0-80.191.255.255
 ISP & DATA COMMUNICATION CONSULTANT:80.191.83.0-80.191.83.255
@@ -7774,6 +7767,7 @@ Bekk Consulting, Oslo:80.239.13.96-80.239.13.127
 Egroup Consulting AS,Oslo:80.239.93.60-80.239.93.63
 Boston Consulting Group:80.239.106.216-80.239.106.223
 Teleconsulting  AS:80.239.123.8-80.239.123.15
+WieskeÂ´s Crew KG:80.239.139.192-80.239.139.223
 Akamai International B.V:80.239.144.0-80.239.144.63
 Akamai Technologies:80.239.144.128-80.239.144.191
 Akamai International BV:80.239.148.0-80.239.149.255
@@ -9432,6 +9426,7 @@ Beijing Founder Broadband Network Technology Co Ltd:121.4.0.0-121.5.255.255
 China Dragon Telecom Co Ltd:121.36.0.0-121.36.255.255
 KINX - Korea Internet Neutral eXchange:121.50.64.0-121.50.127.255
 FreeBit Co., Ltd:121.50.152.0-121.50.159.255
+Oriental Cable Network Co Ltd:121.76.0.0-121.77.255.255
 KINX - Korea Internet Neutral eXchange:121.78.0.0-121.78.255.255
 Longtel Networks & Technologies Ltd:121.79.128.0-121.79.191.255
 Vodafone New Zealand Ltd:121.90.0.0-121.90.255.255
@@ -10591,7 +10586,6 @@ Nominet Secondary Name Server:194.83.244.0-194.83.244.255
 (KR0066) Audit Consult Center, Krasnodar:194.84.109.64-194.84.109.71
 InterJurConsult Ltd:194.87.109.0-194.87.109.255
 intec consulting ag:194.88.174.16-194.88.174.31
-remote-kvm-cache:194.90.38.32-194.90.38.63
 Bar-ilan-VRF-pool-2:194.90.229.0-194.90.229.255
 L2TP-VRF:194.90.248.100-194.90.248.103
 Deutsche Bundespost Telekom:194.94.241.0-194.94.241.255
@@ -11720,6 +11714,7 @@ The Hong Kong Council of the Church of Christ in C:202.64.241.96-202.64.241.127
 ShaTin Baptish Church:202.64.242.96-202.64.242.127
 Join Wealth Consultancy Ltd:202.65.192.80-202.65.192.95
 JX System Consultants Co:202.65.195.16-202.65.195.23
+Global Access Consultant Ltd (lota):202.67.131.96-202.67.131.127
 AsiaVest Investment Advisory Limited:202.67.132.64-202.67.132.95
 Pasona Consultants (HK) Ltd:202.67.134.0-202.67.134.31
 The Salvation Army:202.67.135.160-202.67.135.191
@@ -12181,6 +12176,7 @@ MMS Consulting:203.117.10.64-203.117.10.79
 FTMS Consultants Pte Ltd:203.117.15.176-203.117.15.191
 Cnet Networks Asia Pacific Pte Ltd:203.117.95.96-203.117.95.111
 AKAMAI Technologies:203.117.134.192-203.117.134.255
+Grid Design Advertising Consultants:203.117.175.160-203.117.175.191
 Akamai Financial Market (S) PL:203.120.39.208-203.120.39.223
 H R PERKINS CONSULTANTS:203.120.110.128-203.120.110.159
 HammerSmith Consulting & Procurement Centre Pte L:203.120.240.224-203.120.240.255
@@ -12667,6 +12663,7 @@ L. & G. Consultants Ltd:204.239.246.0-204.239.247.255
 AKAMAI TECHNOLOGIES INC:204.245.122.0-204.245.122.255
 Amazon.com, Inc:204.246.160.0-204.246.191.255
 Xnet Information Systems:204.248.48.0-204.248.63.255
+AT&T:205.128.244.0-205.128.245.255
 United Methodist Communications:205.129.224.0-205.129.255.255
 AiNET Corporation:205.134.160.0-205.134.191.255
 Cable & Wireless Americas Operations, Inc:205.140.176.0-205.140.191.255
@@ -13160,7 +13157,6 @@ St. Pauls Episcopal Church (92057-1):208.37.254.244-208.37.254.244
 AKAMAI TECHNOLOGIES INC. Co-Lo:208.38.45.128-208.38.45.255
 Digital Resources Inc:208.38.192.0-208.38.255.255
 Pinnacle Advisory Group:208.39.141.0-208.39.141.15
-Trident Advisors:208.39.144.112-208.39.144.127
 Black Eagle Consulting:208.39.192.144-208.39.192.151
 CVL Consultants Inc:208.39.196.80-208.39.196.87
 Churchill Mgmt. Group:208.41.36.128-208.41.36.191
@@ -13678,7 +13674,6 @@ Object Services and Consulting:209.98.55.24-209.98.55.31
 SRF Consulting:209.98.55.152-209.98.55.159
 Grace Church:209.98.74.0-209.98.74.127
 Holy Name of Jesus Church:209.98.81.128-209.98.81.159
-Akamai Technologies:209.98.82.64-209.98.82.95
 Faith Lutheran Church:209.98.153.144-209.98.153.151
 Alto Consulting & Training:209.98.198.192-209.98.198.255
 SRF Consulting Group, Inc:209.98.205.0-209.98.205.15
@@ -14689,7 +14684,6 @@ PROW SRL INTERNATIONAL MANAGEMENT CONSULTING:212.17.219.224-212.17.219.231
 COMPANIE'S ADVISOR:212.17.220.32-212.17.220.39
 PROJECT CONSULTING SRL:212.17.220.136-212.17.220.143
 CNET Networks Deutschland GmbH:212.18.28.192-212.18.28.223
-HPC Hamburg Port Consulting GmbH:212.18.78.136-212.18.78.143
 Vodafone Portugal:212.18.160.0-212.18.163.255
 Vodafone Portugal:212.18.164.0-212.18.165.255
 Vodafone Portugal:212.18.166.8-212.18.169.255
@@ -14830,6 +14824,7 @@ DMZ Management und Consulting:212.86.204.136-212.86.204.143
 Clausmark Consulting GmbH:212.86.204.192-212.86.204.223
 B+H Consulting GmbH:212.86.206.48-212.86.206.55
 Brink's Ziegler:212.88.239.80-212.88.239.95
+Consulting agency:212.89.177.0-212.89.177.7
 Clouditalia Telecomunicazioni S.p.A:212.90.0.0-212.90.31.255
 PC&S Portfolio Consulting & Services AG:212.90.197.88-212.90.197.95
 Brainware Consulting & Development AG:212.90.206.48-212.90.206.63
@@ -15250,6 +15245,7 @@ Solar Business Consultancy:212.240.57.96-212.240.57.111
 Stoneleigh Consultancy Ltd:212.240.83.96-212.240.83.127
 JMP Consultants Ltd:212.240.134.32-212.240.134.32
 Information Science Consultants Ltd:212.240.156.160-212.240.156.175
+Robert Doughty Consultancy Ltd:212.240.166.20-212.240.166.23
 Couch Consulting Engineers:212.240.166.196-212.240.166.199
 Stour Valley Consultancy:212.240.207.64-212.240.207.71
 YMCA Herrington Burn:212.240.225.224-212.240.225.239
@@ -15543,6 +15539,7 @@ AKAMAI TECHNOLOGIES COLOCATION:213.131.103.0-213.131.103.255
 Amis Consulting Limited:213.131.160.16-213.131.160.23
 Erna Low Consultants Limited:213.131.162.16-213.131.162.19
 Erna Low Consultants Limited:213.131.162.96-213.131.162.127
+Web Wizard Consulting:213.131.168.88-213.131.168.95
 Sagnetik Consulting:213.131.168.176-213.131.168.183
 Genesis Consulting:213.131.172.64-213.131.172.71
 Genesis Consultancy:213.131.187.248-213.131.187.255
@@ -15918,6 +15915,7 @@ ICI-First Baptist Church of Milford:216.2.0.248-216.2.0.251
 ICI-Sales Consultants of Raleigh-Durham:216.2.3.32-216.2.3.63
 ICI-Meridian Investment Advisors, Inc:216.2.3.192-216.2.3.223
 ICI-United Consulting Engineers & Architects:216.2.4.144-216.2.4.159
+STFI-Win Advisory Group:216.2.4.176-216.2.4.191
 ICI-North Metro Baptist Church:216.2.10.16-216.2.10.31
 ICI-Gastroenterolgy Consultants:216.2.10.32-216.2.10.63
 STFI-Murphy LaRocca Consulting Group, Inc:216.2.13.24-216.2.13.31
@@ -16413,6 +16411,7 @@ International Internet Consulting Corporation:216.80.28.176-216.80.28.191
 Catholic Charities:216.80.28.192-216.80.28.199
 CTI Consulting:216.80.33.0-216.80.33.63
 Second Millennium Consulting Inc:216.80.43.128-216.80.43.135
+TWJ Consulting LLC:216.80.44.224-216.80.44.239
 Vijit Consulting:216.80.51.200-216.80.51.207
 Aires Consulting Group:216.80.61.128-216.80.61.143
 Symmetrix Consulting:216.80.61.208-216.80.61.215
@@ -16456,7 +16455,6 @@ Cross of Hope Lutheran Church ELCA:216.84.177.40-216.84.177.47
 Foy Consulting & Engineering, LLC:216.85.4.8-216.85.4.15
 Christ Church PCA:216.85.48.0-216.85.48.7
 American Consulting Engineers:216.85.84.120-216.85.84.127
-Reliance Capital Advisors, Inc:216.85.84.232-216.85.84.239
 United States Catholic Conferences:216.85.95.64-216.85.95.79
 COUNSELING & CONSULTING SERVICES:216.85.118.72-216.85.118.79
 Heart of the Springs Church:216.85.131.112-216.85.131.119
@@ -17467,7 +17465,6 @@ Oberlaender GmbH&Co KG, Erdingen:217.76.101.184-217.76.101.191
 Akamai servers in the Luna Network:217.77.138.128-217.77.138.159
 Frux Advisors Oy:217.77.196.24-217.77.196.31
 Systeam Consulting Oy:217.77.197.240-217.77.197.255
-SYSteam Consulting Oy, Finland:217.77.203.128-217.77.203.255
 private testbed of DTH:217.79.176.64-217.79.176.79
 DVH-Logistik GmbH:217.89.49.96-217.89.49.103
 Ev.-luth. Oberkirchenrat:217.89.54.32-217.89.54.39
@@ -17642,7 +17639,6 @@ AKAMAI-UK:217.163.16.0-217.163.17.255
 Food Consultancy & Organization BV:217.166.41.200-217.166.41.207
 St Consultatieburo V Alkohol Drugs Drenthe:217.166.50.0-217.166.50.15
 Cendris Dataconsulting BV:217.166.87.192-217.166.87.207
-Sam Consulting:217.166.90.248-217.166.90.255
 Tommorrow Pensioenconsultants BV:217.166.95.96-217.166.95.103
 Twijnstra Gudde Management Consultants BV:217.166.101.248-217.166.101.255
 G B Consultancy:217.166.105.48-217.166.105.55
@@ -17790,6 +17786,7 @@ Nunwood Consulting:217.206.54.144-217.206.54.159
 Childrens Liver Disease Foundation:217.206.76.136-217.206.76.143
 TSO Consulting:217.206.81.176-217.206.81.183
 Land Use Consultants:217.206.86.160-217.206.86.175
+DS  Consulting Services:217.206.88.128-217.206.88.143
 Mouchel Consulting Ltd:217.206.90.192-217.206.90.199
 Prancing Horse Consultancy Limited:217.206.99.208-217.206.99.223
 The Environmental Project Consulting Group:217.206.102.0-217.206.102.7
