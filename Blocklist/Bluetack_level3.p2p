@@ -270,6 +270,7 @@ MCMILLAN CONSULTING:12.36.127.32-12.36.127.63
 FACSPRO INFO TECH CONSULTING:12.36.194.0-12.36.195.255
 SANDHILLS COMP. CONSULT:12.36.202.0-12.36.202.255
 GLASGOW ELECTRIC PLANT:12.36.232.0-12.36.239.255
+B.C. ZIEGLER &amp; COMPANY:12.37.0.176-12.37.0.183
 B.C. ZIEGLER COMPANY:12.37.1.208-12.37.1.223
 ADMINISTRATIVE COMPUTER CONSULTANTS:12.37.68.96-12.37.68.127
 ADMINISTRATIVE COMPUTER CONSULTANTS:12.37.71.0-12.37.71.255
@@ -648,8 +649,8 @@ OVH Systems:37.59.0.0-37.59.255.255
 UK2.NET:37.130.224.0-37.130.231.255
 WEDOS Hosting CZ:37.157.192.0-37.157.199.255
 Republican Association BELTELECOM:37.212.0.0-37.215.255.255
+theknot.com:38.96.130.128-38.96.130.191
 Boston Colocation, Inc:38.97.113.112-38.97.113.127
-Network Foundations:38.98.129.0-38.98.129.255
 Getwireless.net / Accuweather:38.98.208.0-38.98.219.255
 Consensus:38.99.20.0-38.99.21.255
 MetroFi Inc:38.99.84.0-38.99.87.255
@@ -769,7 +770,6 @@ Bahnhof Internet, Sweden - Private Customers:46.59.10.0-46.59.10.255
 OVH SAS:46.105.0.0-46.105.255.255
 OVH SAS Dedicated Servers:46.105.32.0-46.105.63.255
 Amazon Data Services Ireland Ltd (EC2):46.137.0.0-46.137.127.255
-Amazon Data Services Ireland - Cloudfront LHR3:46.137.208.0-46.137.215.255
 NetDirekt:46.165.208.0-46.165.215.255
 Turksat  Uydu-Net Internet:46.196.0.0-46.196.255.255
 Cloudee.eu DataCamp Limited shared subnet:46.234.103.0-46.234.103.255
@@ -1814,7 +1814,6 @@ Egton Consulting & Technical:62.173.82.208-62.173.82.215
 MLM Consulting Engineers:62.173.84.173-62.173.84.174
 MLM Consulting Engineers:62.173.84.184-62.173.84.191
 MLM Consulting Engineers:62.173.84.200-62.173.84.204
-MLM Consulting Engineers:62.173.84.212-62.173.84.212
 MLM Consulting Engineers:62.173.84.220-62.173.84.223
 Core Consultancy Ltd:62.173.85.77-62.173.85.77
 Core Consultancy Ltd:62.173.85.80-62.173.85.83
@@ -4061,7 +4060,6 @@ Majed AlMajed:65.110.56.170-65.110.56.179
 Logical Consulting Group:65.111.88.0-65.111.88.255
 CUSTOM SOFTWARE INC:65.111.192.0-65.111.223.255
 AKAMAI TECHNOLOGIES INC:65.112.206.96-65.112.206.127
-AKAMAI TECHNOLOGIES INC:65.113.17.128-65.113.17.255
 FIRST COMMUNICATIONS:65.114.88.0-65.114.89.255
 AKAMAI TECHNOLOGIES INC:65.114.98.128-65.114.98.191
 AKAMAI TECHNOLOGIES INC:65.114.105.0-65.114.105.63
@@ -5566,7 +5564,6 @@ The Church For Unity:68.124.41.48-68.124.41.55
 Good News Missionary:68.124.83.48-68.124.83.55
 Avi Consulting Inc:68.124.116.192-68.124.116.199
 Glory Church Of Jesus:68.124.118.16-68.124.118.23
-Trinity Lutheran Church:68.124.149.232-68.124.149.239
 Danielian Consulting:68.124.156.64-68.124.156.71
 St Paul S Presby Church:68.124.158.32-68.124.158.39
 The Salvation Army:68.124.171.104-68.124.171.111
@@ -5697,7 +5694,6 @@ Akamai Technologies, Inc:69.44.114.0-69.44.114.255
 Akamai Technologies, Inc:69.44.123.0-69.44.123.31
 Akamai Technologies:69.44.123.32-69.44.123.63
 Akamai Technologies, Inc:69.44.123.64-69.44.123.191
-Akamai Technologies, Inc:69.44.124.224-69.44.124.255
 Akamai Technologies, Inc:69.44.177.192-69.44.177.255
 Kramer Ceilley and Associates:69.44.204.0-69.44.207.255
 Akamai Technologies, Inc:69.45.78.0-69.45.78.31
@@ -6600,7 +6596,6 @@ Natures Window Inc:70.141.101.8-70.141.101.15
 AOL-060113030129:70.142.234.128-70.142.234.143
 AOL-060114011833:70.142.235.48-70.142.235.63
 AOL-060114012022:70.142.235.64-70.142.235.79
-AOL-060114012238:70.142.235.80-70.142.235.95
 City of Elberton:70.150.9.0-70.150.9.255
 Cox Communications|Akamai:70.167.150.0-70.167.151.255
 WorldWide Merchant:70.167.221.2-70.167.221.9
@@ -6715,7 +6710,6 @@ Private Customer - SBC Internet Services:70.241.45.104-70.241.45.119
 Private Customer - SBC Internet Services:70.241.45.144-70.241.45.167
 Private Customer - SBC Internet Services:70.241.45.192-70.241.45.199
 Private Customer - SBC Internet Services:70.241.45.216-70.241.45.223
-Private Customer - SBC Internet Services:70.241.45.240-70.241.45.247
 Private Customer - SBC Internet Services:70.241.46.8-70.241.46.15
 Mc Consulting Inc:70.241.46.16-70.241.46.23
 Private Customer - SBC Internet Services:70.241.46.32-70.241.46.39
@@ -7049,6 +7043,7 @@ Road Runner:76.172.64.0-76.172.95.255
 DANIEL KLIMAN-070124120206:76.192.234.16-76.192.234.23
 JOE EDWARDS-070315214202:76.194.57.184-76.194.57.191
 CNET NETWORKS INC.-070330210729:76.199.135.40-76.199.135.47
+THOMAS HOLDEN DBA-070307095343:76.199.178.24-76.199.178.31
 bras45.pltnca03022007-643:76.200.160.0-76.200.167.255
 CNET-070315215037:76.201.32.232-76.201.32.239
 CNET-070327211139:76.202.158.192-76.202.158.199
@@ -7111,7 +7106,6 @@ Entanet:78.32.74.0-78.32.102.255
 Entanet:78.32.105.0-78.32.107.255
 Entanet:78.32.110.0-78.32.115.255
 Entanet:78.32.117.0-78.32.127.255
-Entanet:78.32.161.0-78.32.179.255
 Entanet:78.32.188.0-78.32.255.255
 Information Technology Company (ITC):78.38.0.0-78.39.255.255
 A.G.S. Associazione Giovanile Salesiana:78.40.128.0-78.40.135.255
@@ -7917,6 +7911,7 @@ Akamai Technologies:81.52.205.0-81.52.205.127
 Akamai Technologies:81.52.206.0-81.52.206.127
 Akamai:81.52.206.128-81.52.206.255
 Akamai Technologies:81.52.207.0-81.52.207.255
+Akamai Technologies - US machines connected to FT:81.52.236.0-81.52.236.255
 Akamai Technologies - US machines connected to FT:81.52.248.0-81.52.250.191
 Akamai Technologies - US machines connected to FT AS5511:81.52.250.192-81.52.250.255
 Akamai Technologies:81.52.251.0-81.52.251.255
@@ -8247,7 +8242,6 @@ Bridgeway Consulting:82.0.195.0-82.0.195.15
 International Churches of Christ:82.68.14.16-82.68.14.23
 Fichtner Consulting Engineers:82.68.41.176-82.68.41.183
 Mr Jeffery Lay:82.68.45.0-82.68.45.7
-S2S Consultants Limited:82.68.49.144-82.68.49.175
 Elliott Advisors (UK) Ltd:82.68.56.8-82.68.56.15
 The Church Partnership:82.68.58.112-82.68.58.119
 Matta Consulting Limited:82.68.59.64-82.68.59.71
@@ -8274,6 +8268,7 @@ Tetra Consulting Ltd:82.68.105.16-82.68.105.23
 Empiric Consulting Limited:82.68.105.88-82.68.105.95
 Mr Michael Bearne:82.68.105.128-82.68.105.135
 Springhill Consultants Limited:82.68.105.152-82.68.105.159
+E-Consulting LTD:82.68.105.176-82.68.105.183
 Directives Advisory Services Limited:82.68.108.8-82.68.108.15
 Consultant Care:82.68.111.72-82.68.111.79
 Helion Consulting Limited:82.68.111.160-82.68.111.167
@@ -8335,7 +8330,6 @@ Mr Dave Ferrier:82.69.240.224-82.69.240.231
 Tetra Consulting Ltd:82.70.2.128-82.70.2.135
 4G Consulting Limited:82.70.4.216-82.70.4.223
 Next Step Consulting Ltd:82.70.6.32-82.70.6.39
-Westcott Consulting Associates:82.70.12.24-82.70.12.31
 WEBvein Consulting Ltd:82.70.14.224-82.70.14.231
 JBA Consulting:82.70.15.80-82.70.15.87
 Church UK Retail Ltd:82.70.33.224-82.70.33.231
@@ -9790,6 +9784,7 @@ IUnet:151.56.97.0-151.56.97.255
 Field Marketing Activities S.r.l:151.99.128.240-151.99.128.255
 Fasten Italia S.r.l:151.99.130.32-151.99.130.63
 MAKIKA:151.99.130.160-151.99.130.191
+P & P Consulting Srl:151.99.130.208-151.99.130.223
 Intercontact Network Consulting:151.99.238.64-151.99.238.71
 Jaakko Poyry Oy:151.105.0.0-151.105.255.255
 Burns and Roe Enterprises, Inc:151.122.0.0-151.122.255.255
@@ -10809,6 +10804,7 @@ Network Consultancy:195.0.83.0-195.0.83.255
 pi-consult GmbH:195.2.178.128-195.2.178.191
 Internet On Demand Ltd:195.3.136.0-195.3.139.255
 Evangelische Kirche in Mannheim:195.4.1.49-195.4.1.51
+Son IT Consulting:195.4.1.80-195.4.1.95
 Osterloh Consulting Services:195.4.1.168-195.4.1.168
 EXPERTEL CONSULTING:195.6.79.208-195.6.79.215
 VIDEOTRONIC FRANCE:195.6.81.24-195.6.81.27
@@ -13877,6 +13873,7 @@ Akamai Technologies:209.170.119.64-209.170.119.127
 Speedera Networks:209.172.94.0-209.172.94.255
 ELM Consulting:209.172.181.64-209.172.181.95
 VJIL Consulting Limited:209.172.184.0-209.172.184.7
+Salvation Army:209.177.0.192-209.177.0.223
 New Life Church:209.177.130.96-209.177.130.119
 Pegasus Consulting Group, Inc:209.178.217.144-209.178.217.159
 Positive Financial Advisors:209.179.112.208-209.179.112.223
@@ -13922,6 +13919,7 @@ Akamai Technologies:209.190.244.32-209.190.244.63
 DecisionPath Consulting:209.190.247.96-209.190.247.111
 Grimaldi Consulting Group:209.191.22.16-209.191.22.31
 Investment Advisors & Consultants, Inc:209.191.22.208-209.191.22.223
+Shields and Patel Consulting Group:209.191.33.144-209.191.33.159
 Micro-Teck Consulting:209.191.35.96-209.191.35.111
 Brencourt Advisors:209.191.141.0-209.191.141.255
 Concordia Advisors, LLC:209.191.173.0-209.191.173.31
@@ -13936,7 +13934,6 @@ Lara Consulting:209.192.156.48-209.192.156.55
 Lara Consulting:209.192.156.88-209.192.156.95
 welsh consulting:209.192.162.32-209.192.162.63
 Vanderweil Facilities Advisors:209.192.164.8-209.192.164.15
-Johnson Consulting:209.192.166.128-209.192.166.159
 Janus Consulting:209.192.213.32-209.192.213.39
 Trust Advisory Group:209.192.220.40-209.192.220.47
 Trust Advisory Group:209.192.222.144-209.192.222.159
@@ -15135,7 +15132,6 @@ Private Customer (via Tikka Services Oy):212.226.51.240-212.226.51.247
 Private Customer (via Tikka Services Oy):212.226.52.8-212.226.52.31
 Private Customer (via Tikka Services Oy):212.226.52.40-212.226.52.47
 Private Customer (via Tikka Services Oy):212.226.52.64-212.226.52.71
-Private Customer (via Tikka Services Oy):212.226.52.80-212.226.52.87
 Private Customer (via Tikka Services Oy):212.226.52.112-212.226.52.127
 Private Customer (via Tikka Services Oy):212.226.52.176-212.226.52.199
 Private Customer (via Tikka Services Oy):212.226.52.224-212.226.52.231
@@ -16517,6 +16513,7 @@ Private Customer - SBC Internet Services:216.101.11.64-216.101.11.71
 Private Customer - SBC Internet Services:216.101.33.136-216.101.33.143
 David Peter Consulting:216.101.34.112-216.101.34.119
 Private Customer - SBC Internet Services:216.101.48.128-216.101.48.255
+The Salvation Army10763863:216.101.68.176-216.101.68.183
 Red Hill Lutheran Church of Tustin:216.101.71.160-216.101.71.167
 Flasch Business Consulting:216.101.73.224-216.101.73.231
 All Saints Episcopal Church:216.101.75.96-216.101.75.127
@@ -16530,6 +16527,7 @@ Solano Vly Church:216.102.45.136-216.102.45.143
 David A Ziegler:216.102.64.224-216.102.64.255
 C-J Advisory:216.102.65.248-216.102.65.255
 Steinhorn Consulting:216.102.66.32-216.102.66.63
+dsl.snfc21.pacbell.net:216.102.88.0-216.102.95.255
 Private Customer - SBC Internet Services:216.102.96.0-216.102.97.255
 Consulting Engineers And Land Surgeons Of California:216.102.118.24-216.102.118.31
 Hicks Consulting Group:216.102.122.64-216.102.122.71
@@ -17893,7 +17891,6 @@ Akamai Technologies:217.212.244.96-217.212.244.127
 Akamai Technologies:217.212.245.64-217.212.245.95
 Akamai International B.V:217.212.245.128-217.212.245.191
 Akamai International B.V:217.212.246.0-217.212.247.255
-Akamai International:217.212.252.64-217.212.252.127
 Akamai International B.V:217.212.252.128-217.212.252.255
 Information Technology Company (ITC):217.218.0.0-217.219.255.255
 ISP & DATA COMMUNICATION CONSULTANT:217.218.143.0-217.218.143.255
