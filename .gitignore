@@ -5,3 +5,7 @@ Blocklist/cidr.gz
 Blocklist/lorem.txt
 Blocklist/gztest.py
 .idea/**
+# Generated Pages artifacts
+/public/torrent.p2p
+/public/torrent.p2p.gz
+/public/torrent.cidr

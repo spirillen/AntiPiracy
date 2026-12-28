@@ -1,59 +1,99 @@
-name: Update external sources
+name: Update sources and publish Pages
 
-# Controls when the action will run. 
 on:
-  push:
-    branches:
-      - "master"
   schedule:
     - cron: "52 * * * *"
-
-  # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
-env:
-  GIT_NAME: "${{ secrets.GIT_NAME }}"
-  GIT_EMAIL: "${{ secrets.GIT_EMAIL }}"
-  GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
+permissions:
+  contents: read
+
+concurrency:
+  group: update-and-publish-pages
+  cancel-in-progress: false
 
 jobs:
-  scheduler:
-    name: Trigger action
-    runs-on: "${{ matrix.os }}"
-
-    strategy:
-      fail-fast: false
-      matrix:
-        python_version:
-          - "3.12"
-        os:
-          - ubuntu-latest
+  build:
+    name: Update sources and build Pages artifact
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    outputs:
+      artifact_id: ${{ steps.upload_pages.outputs.artifact_id }}
 
     steps:
-      - uses: actions/checkout@main #Obviously yet another american...
-        name: Clone repository
+      - name: Check out master
+        uses: actions/checkout@v6
         with:
-          token: "${{ secrets.GITHUB_TOKEN }}"
+          ref: master
 
-      - name: Update the CIDR lists
+      - name: Update CIDR lists
+        run: bash "$GITHUB_WORKSPACE/Blocklist/cidr_update.sh"
+
+      - name: Update IP range lists
+        run: bash "$GITHUB_WORKSPACE/Blocklist/update.sh"
+
+      - name: Commit source-list changes
+        env:
+          GIT_NAME: ${{ secrets.GIT_NAME }}
+          GIT_EMAIL: ${{ secrets.GIT_EMAIL }}
         run: |
-          bash "${{ github.workspace }}/Blocklist/cidr_update.sh"
+          git config user.name "$GIT_NAME"
+          git config user.email "$GIT_EMAIL"
+          git add -A -- Blocklist/
+          if ! git diff --cached --quiet; then
+            git commit -m "Update AntiPiracy source lists: $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git push origin HEAD:master
+          else
+            echo "No source-list changes to commit."
+          fi
 
-      - name: Update the IP-Range lists
+      - name: Build Pages files
+        run: bash "$GITHUB_WORKSPACE/build_pages.sh"
+
+      - name: Verify build outputs
         run: |
-          bash "${{ github.workspace }}/Blocklist/update.sh"
+          test -s public/torrent.p2p
+          test -s public/torrent.p2p.gz
+          test -s public/torrent.cidr
 
-      - name: Commit changes
-        run: |
-          tag=$(date +'day: %j of year %Y %H:%M:%S')
-          git config --local user.name "${GIT_NAME}"
-          git config --local user.email "${GIT_EMAIL}"
-          git add .
-          git commit -m "AntiPiracy list updated: `date '+%d. %B %Y %H:%M %Z'`" -a
-          git pull --rebase
+      - name: Add Pages homepage
+        run: cp docs/index.html public/index.html
 
-      - name: Push changes
-        uses: ad-m/github-push-action@master
+      - name: Upload Pages artifact
+        id: upload_pages
+        uses: actions/upload-pages-artifact@v4
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          branch: ${{ github.ref }}
+          path: public/
+          retention-days: 1
+
+  deploy_github_pages:
+    name: Deploy to GitHub Pages
+    runs-on: ubuntu-latest
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+    steps:
+      - name: Deploy Pages artifact
+        uses: actions/deploy-pages@v5
+
+  trigger_framagit_pages:
+    name: Publish to Framagit Pages
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Trigger Framagit Pages pipeline
+        env:
+          FRAMAGIT_TRIGGER_TOKEN: ${{ secrets.FRAMAGIT_TRIGGER_TOKEN }}
+          GITHUB_ARTIFACT_ID: ${{ needs.build.outputs.artifact_id }}
+        run: |
+          curl --fail --silent --show-error --retry 3 \
+            --request POST \
+            --form "token=${FRAMAGIT_TRIGGER_TOKEN}" \
+            --form "ref=master" \
+            --form "variables[GITHUB_ARTIFACT_ID]=${GITHUB_ARTIFACT_ID}" \
+            "https://framagit.org/api/v4/projects/spirillen%2FAntiPiracy/trigger/pipeline"
