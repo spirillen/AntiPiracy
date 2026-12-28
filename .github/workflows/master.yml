@@ -48,6 +48,13 @@ jobs:
           else
             echo "No source-list changes to commit."
           fi
+      - name: Check antip2p source
+        run: |
+          curl --fail --location --silent --show-error --retry 3 \
+            https://silo.glasz.org/antip2p.list.gz -o /tmp/antip2p.gz
+          gzip -t /tmp/antip2p.gz
+          printf 'Decompressed bytes: '
+          gzip -dc /tmp/antip2p.gz | wc -c
 
       - name: Build Pages files
         run: bash -x "$GITHUB_WORKSPACE/build_pages.sh"
