@@ -50,7 +50,7 @@ jobs:
           fi
 
       - name: Build Pages files
-        run: bash "$GITHUB_WORKSPACE/build_pages.sh"
+        run: bash -x "$GITHUB_WORKSPACE/build_pages.sh"
 
       - name: Verify build outputs
         run: |
