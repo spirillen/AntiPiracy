@@ -3,7 +3,7 @@
 To keep track of current torrent and what have been done
 
 
-https://silo.glasz.org/antip2p.list.gz
+https://spirillen.frama.io/AntiPiracy
 
 
 Other hot places could be https://www.qbittorrent.org/

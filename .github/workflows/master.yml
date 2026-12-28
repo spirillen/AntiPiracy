@@ -70,7 +70,7 @@ jobs:
 
       - name: Upload Pages artifact
         id: upload_pages
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: public/
           retention-days: 1
