@@ -43,11 +43,6 @@ for id in ydxerpxkpcfqjaybcssw gyisgnzbhppbvsphucsw uwnukjqktoggdknzrhgh; do
   cat "${TMP_DIR}/cidr-${id}" >> "${TMP_DIR}/cidr.raw"
 done
 
-fetch_gzip 'https://silo.glasz.org/antip2p.list.gz' "${TMP_DIR}/antip2p"
-cat "${TMP_DIR}/antip2p" >> "${TMP_DIR}/p2p.raw"
-sed -E '/192\.168\.0\.0-192\.168\.255\.255|RFC5735|FNLC|RFC1918/d' \
-  "${TMP_DIR}/antip2p" | cut -d ':' -f 2 >> "${TMP_DIR}/cidr.raw"
-
 for name in extra spy update; do
   fetch_text \
     "https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/master/data/p2p/${name}.txt" \
