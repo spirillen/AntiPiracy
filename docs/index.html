@@ -1,63 +1,192 @@
 <!doctype html>
-
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Torrent BlockList</title>
-  <meta name="description" content="Torrent BlockLists for torrent clients like Transmission and qBittorrent">
-  <meta name="author" content="https://www.mypdns.org/p/Spirillen/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Download AntiPiracy blocklists for compatible torrent clients and network tools.">
+  <title>AntiPiracy — Blocklist Downloads</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17213b;
+      --paper: #fff8df;
+      --red: #ed4b35;
+      --yellow: #ffd447;
+      --blue: #45c5d8;
+      --green: #4aaf75;
+    }
 
-<style>
-html {
-    background-attachment: fixed;
-    background-image: url(background.jpg), url(background_1.jpg);
-    display: block;
-    position: absolute;
-    left: 0;
-    top: 0;
-    background-size: 100% auto;
-    z-index: 1;
-    background-color: hsla(240, 100%, 50%,0.70);
-    background-blend-mode: color-dodge;
-    background-repeat: no-repeat;
-}
+    * { box-sizing: border-box; }
 
-body {
-  width: 100%;
-  min-height: 100%;
-  position: absolute;
-  top: 0;
-  left: 0;
-  margin: 0;
-  background-color: hsla(240, 100%, 50%,1);
-}
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 2rem 1rem;
+      color: var(--ink);
+      background:
+        radial-gradient(circle, #ffffff30 1.5px, transparent 1.8px) 0 0 / 14px 14px,
+        linear-gradient(145deg, #16294c, #254f78 55%, #16757c);
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
 
-footer {
-  display: block;
-}
+    main {
+      width: min(100%, 760px);
+      margin: 2rem auto;
+      padding: clamp(1.4rem, 5vw, 3rem);
+      background: var(--paper);
+      border: 5px solid var(--ink);
+      border-radius: 28px;
+      box-shadow: 10px 12px 0 #10182dbb;
+      position: relative;
+      overflow: hidden;
+    }
 
-a {
-  color: white;
-}
-</style>
+    main::before {
+      content: "★";
+      position: absolute;
+      top: -2.5rem;
+      right: 1rem;
+      color: var(--yellow);
+      -webkit-text-stroke: 3px var(--ink);
+      font-size: 9rem;
+      line-height: 1;
+      transform: rotate(12deg);
+      pointer-events: none;
+    }
 
+    .eyebrow {
+      display: inline-block;
+      margin: 0 0 1rem;
+      padding: .35rem .8rem;
+      color: var(--ink);
+      background: var(--yellow);
+      border: 3px solid var(--ink);
+      border-radius: 999px;
+      font-size: .8rem;
+      font-weight: 900;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      transform: rotate(-2deg);
+    }
+
+    h1 {
+      max-width: 12ch;
+      margin: 0;
+      font-size: clamp(2.6rem, 9vw, 5rem);
+      font-weight: 1000;
+      letter-spacing: -.06em;
+      line-height: .92;
+      text-shadow: 3px 3px 0 var(--yellow);
+    }
+
+    .intro {
+      max-width: 52ch;
+      margin: 1.4rem 0 2rem;
+      font-size: 1.08rem;
+      line-height: 1.6;
+    }
+
+    .downloads {
+      display: grid;
+      gap: 1rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .downloads a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1rem 1.2rem;
+      color: var(--ink);
+      background: white;
+      border: 3px solid var(--ink);
+      border-radius: 16px;
+      box-shadow: 4px 5px 0 var(--ink);
+      font-weight: 850;
+      text-decoration: none;
+      transition: transform .15s ease, box-shadow .15s ease;
+    }
+
+    .downloads a:hover,
+    .downloads a:focus-visible {
+      transform: translate(3px, 3px) rotate(-.5deg);
+      box-shadow: 1px 2px 0 var(--ink);
+      outline: 3px solid var(--red);
+      outline-offset: 4px;
+    }
+
+    .downloads a::after {
+      content: "DOWNLOAD ↗";
+      padding: .4rem .65rem;
+      color: white;
+      background: var(--red);
+      border: 2px solid var(--ink);
+      border-radius: 9px;
+      font-size: .72rem;
+      letter-spacing: .04em;
+      white-space: nowrap;
+    }
+
+    .downloads li:nth-child(2) a::after { background: #3278bb; }
+    .downloads li:nth-child(3) a::after { background: var(--green); }
+
+    .note {
+      margin: 1.6rem 0 0;
+      padding: 1rem;
+      background: #e4f7f5;
+      border: 2px dashed var(--ink);
+      border-radius: 14px;
+      line-height: 1.5;
+    }
+
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 2px solid #17213b55;
+      font-size: .9rem;
+      line-height: 1.7;
+    }
+
+    footer a { color: #174f87; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
 </head>
-
 <body>
-<main>
-  <article>
-   <ul>
-      <li style="color:white;"><a href="https://spirillen.github.io/AntiPiracy/torrent.p2p.gz" download>gz</a></li>
-      <li style="color:white;"><a href="https://spirillen.github.io/AntiPiracy/torrent.p2p" download>p2p</a></li>
-      <li style="color:white;"><a href="https://spirillen.github.io/AntiPiracy/torrent.txt" download>cidr</a></li>
-    </ul>
-  </article>
-</main>
+  <main>
+    <p class="eyebrow">Blocklist downloads</p>
+    <h1>Keep the bad actors out.</h1>
+    <p class="intro">
+      AntiPiracy blocklists for compatible torrent clients and network tools.
+      Pick the format that fits your setup.
+    </p>
 
-<footer>
-  <p><a href="https://www.mypdns.org/">My Privacy DNS</a> | <a href="https://github.com/mypdns">GitHub</a></p>
-  <p>Copyright</p>
-</footer>
+    <ul class="downloads">
+      <li><a href="torrent.p2p.gz" download>Compressed peer list <span>(.p2p.gz)</span></a></li>
+      <li><a href="torrent.p2p" download>Peer list <span>(.p2p)</span></a></li>
+      <li><a href="torrent.cidr" download>Network ranges <span>(.cidr)</span></a></li>
+    </ul>
+
+    <p class="note">
+      <strong>Heads-up:</strong> Blocklists can be incomplete or contain false positives.
+      Check your client’s documentation before importing a list.
+    </p>
+
+    <footer>
+      <p>
+        Maintained by <a href="https://www.mypdns.org/">My Privacy DNS</a>
+        · <a href="https://github.com/mypdns">Project organization</a>
+      </p>
+      <p>Use and redistribution are subject to the project’s license.</p>
+    </footer>
+  </main>
 </body>
 </html>
