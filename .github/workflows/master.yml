@@ -1,9 +1,13 @@
 name: Update sources and publish Pages
 
 on:
+  push:
+    branches:
+      - master
   schedule:
     - cron: "52 * * * *"
   workflow_dispatch:
+
 
 permissions:
   contents: read
