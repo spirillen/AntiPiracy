@@ -14,11 +14,9 @@ concurrency:
 
 jobs:
   build:
-    name: Update sources and build Pages artifact
+    name: Build Pages artifact
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    permissions:
-      contents: write
     outputs:
       artifact_id: ${{ steps.upload_pages.outputs.artifact_id }}
 
@@ -27,34 +25,6 @@ jobs:
         uses: actions/checkout@v6
         with:
           ref: master
-
-      - name: Update CIDR lists
-        run: bash "$GITHUB_WORKSPACE/Blocklist/cidr_update.sh"
-
-      - name: Update IP range lists
-        run: bash "$GITHUB_WORKSPACE/Blocklist/update.sh"
-
-      - name: Commit source-list changes
-        env:
-          GIT_NAME: ${{ secrets.GIT_NAME }}
-          GIT_EMAIL: ${{ secrets.GIT_EMAIL }}
-        run: |
-          git config user.name "$GIT_NAME"
-          git config user.email "$GIT_EMAIL"
-          git add -A -- Blocklist/
-          if ! git diff --cached --quiet; then
-            git commit -m "Update AntiPiracy source lists: $(date -u '+%Y-%m-%d %H:%M UTC')"
-            git push origin HEAD:master
-          else
-            echo "No source-list changes to commit."
-          fi
-      - name: Check antip2p source
-        run: |
-          curl --fail --location --silent --show-error --retry 3 \
-            https://silo.glasz.org/antip2p.list.gz -o /tmp/antip2p.gz
-          gzip -t /tmp/antip2p.gz
-          printf 'Decompressed bytes: '
-          gzip -dc /tmp/antip2p.gz | wc -c
 
       - name: Build Pages files
         run: bash -x "$GITHUB_WORKSPACE/build_pages.sh"
